@@ -1,12 +1,11 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "notes": [
-    "Print buttons for estimates and invoices, on the job and in the lists, plus Save and print",
-    "Print last receipt and Print statement at the top of each pay here account",
-    "Keys and mechanic work are off the Reports page. Each has its own Yearly totals button",
-    "A letter to send by certified mail before a repossession, with the last day to catch up shown on the account",
-    "Real texting is built. It stays off until your texting account is connected and an owner turns it on"
+    "Key memory: LotLedger remembers what worked on each kind of car and shows it on your next key job",
+    "On your phone, scan a VIN with the camera",
+    "Customers can sign estimates, work orders, invoices and the Permission to text form on the screen",
+    "Fixed: the Print button inside a form did nothing on phones"
   ],
-  "sha256": "47095bef63eeb611c732a8d5878845244d46e06b077d2e0159d364e11ccb89e2",
-  "size": 102068772
+  "sha256": "ff3e4a13dcadc6070bafc4bbd542141e34a966b3fd712247e8463c48833e4e47",
+  "size": 102106906
 }
