@@ -1,12 +1,8 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "notes": [
-    "The website now matches the Monson Auto Sales plate and sign",
-    "Visitors can browse by trucks, SUVs, vans or cars, then by make, model and price",
-    "Your repair, diagnostics, tire and detailing work is listed",
-    "A Monson Lock and Key section and page, with its own message form",
-    "What you do, a second phone number and the key section can be changed in Settings, Website"
+    "Fixed: clicking a box in Settings made the page go blank, so you could not type in it"
   ],
-  "sha256": "c9956921c896dce1370d126e0dd38c07bce03e0dcc2fcf3ef96506429131737d",
-  "size": 102082951
+  "sha256": "28a2de96462f1d06e0a84edae2e5591068d574538755af60c9e6c2b8acbeea0f",
+  "size": 102076533
 }
