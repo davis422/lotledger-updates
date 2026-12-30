@@ -1,8 +1,13 @@
 {
-  "version": "1.5.1",
+  "version": "1.6.0",
   "notes": [
-    "Fixed: clicking a box in Settings made the page go blank, so you could not type in it"
+    "New Keys and Mechanic pages: estimates, jobs, invoices, payments and a count of your parts",
+    "Key invoices say Monson Lock and Key, and mechanic invoices say Monson Auto",
+    "Year-end packet for your bookkeeper, under Reports",
+    "Attach the receipt to each cost on a car, or take a picture of it with your phone",
+    "LotLedger now works on Android and iPhone, at your website's address with /app on the end",
+    "If a receipt can't open after a payment, the program now says the payment was saved"
   ],
-  "sha256": "28a2de96462f1d06e0a84edae2e5591068d574538755af60c9e6c2b8acbeea0f",
-  "size": 102076533
+  "sha256": "5532fcd759a699675539675daa5b249b26af68cbac64bfd91ac25506b202e5b7",
+  "size": 102097134
 }
