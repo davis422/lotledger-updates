@@ -1,13 +1,12 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "notes": [
-    "New Keys and Mechanic pages: estimates, jobs, invoices, payments and a count of your parts",
-    "Key invoices say Monson Lock and Key, and mechanic invoices say Monson Auto",
-    "Year-end packet for your bookkeeper, under Reports",
-    "Attach the receipt to each cost on a car, or take a picture of it with your phone",
-    "LotLedger now works on Android and iPhone, at your website's address with /app on the end",
-    "If a receipt can't open after a payment, the program now says the payment was saved"
+    "Print buttons for estimates and invoices, on the job and in the lists, plus Save and print",
+    "Print last receipt and Print statement at the top of each pay here account",
+    "Keys and mechanic work are off the Reports page. Each has its own Yearly totals button",
+    "A letter to send by certified mail before a repossession, with the last day to catch up shown on the account",
+    "Real texting is built. It stays off until your texting account is connected and an owner turns it on"
   ],
-  "sha256": "5532fcd759a699675539675daa5b249b26af68cbac64bfd91ac25506b202e5b7",
-  "size": 102097134
+  "sha256": "47095bef63eeb611c732a8d5878845244d46e06b077d2e0159d364e11ccb89e2",
+  "size": 102068772
 }
