@@ -1,10 +1,11 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.2",
   "notes": [
-    "New form: GPS tracker disclosure and consent. Nebraska now requires the buyer's written consent to leave a tracker on a car you sell",
-    "The Monson Lock and Key website shows photos of real jobs and links to your Google reviews",
-    "Pick Google reviews to show there in Settings, Website"
+    "The Monson Lock and Key mail-in page shows prices, shipping, how long it takes and the warranty. Change them in Settings, Website",
+    "That page has a menu where people pick their car and watch how to take the module out",
+    "New Monson Lock and Key logo on its website and on key estimates, work orders and invoices",
+    "The Monson Lock and Key website says lockouts are done by picking the lock, without damage"
   ],
-  "sha256": "a21e84b403e8dab6faaaed45b8ee8ee0b8b4016a8bb7b1dc2cb150933276fcf7",
-  "size": 102106764
+  "sha256": "38dec6c3cf1de46f9c89d40641315f3d457478799404462c7de95eef36c2d6ce",
+  "size": 102130314
 }
