@@ -1,11 +1,10 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "notes": [
-    "Website: people can ask for a key price, ask for a repair time, or get started on buy here pay here. Each one shows up under Leads",
-    "Website: every page in Spanish. It stays off until you turn it on in Settings, Website",
-    "Monson Lock and Key has its own website at its own address, with a price form and a BMW and Mercedes mail-in page. Requests show up under Leads",
-    "Hide or show the repair and buy here pay here pages in Settings, Website"
+    "New form: GPS tracker disclosure and consent. Nebraska now requires the buyer's written consent to leave a tracker on a car you sell",
+    "The Monson Lock and Key website shows photos of real jobs and links to your Google reviews",
+    "Pick Google reviews to show there in Settings, Website"
   ],
-  "sha256": "cf91fd83e4f1d6bddd20a7725bb9678cf7d2db241f2b4f6d018bf05203318cb7",
-  "size": 102074198
+  "sha256": "a21e84b403e8dab6faaaed45b8ee8ee0b8b4016a8bb7b1dc2cb150933276fcf7",
+  "size": 102106764
 }
