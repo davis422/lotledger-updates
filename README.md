@@ -2,7 +2,7 @@
 
 LotLedger is a Windows program for a used car dealership: cars, customers, buy here pay here accounts and Nebraska forms.
 
-**[Download version 1.9.2](https://github.com/davis422/lotledger-updates/raw/main/LotLedger-Setup-1.9.2.exe)**
+**[Download version 1.9.3](https://github.com/davis422/lotledger-updates/raw/main/LotLedger-Setup-1.9.3.exe)**
 
 1. Open the file you downloaded. Windows may warn that it doesn't recognize the app. Click **More info**, then **Run anyway**.
 2. If you already have LotLedger, close it first. Your records stay where they are.

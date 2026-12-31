@@ -1,11 +1,9 @@
 {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "notes": [
-    "The Monson Lock and Key mail-in page shows prices, shipping, how long it takes and the warranty. Change them in Settings, Website",
-    "That page has a menu where people pick their car and watch how to take the module out",
-    "New Monson Lock and Key logo on its website and on key estimates, work orders and invoices",
-    "The Monson Lock and Key website says lockouts are done by picking the lock, without damage"
+    "Delete leads. Open one and press Delete, or check several in the list and delete them together",
+    "The forms on both websites stop more spam before it becomes a lead"
   ],
-  "sha256": "38dec6c3cf1de46f9c89d40641315f3d457478799404462c7de95eef36c2d6ce",
-  "size": 102130314
+  "sha256": "5781bb65c3e9546c496500fd8ffbe380b78011a677f3bf9b8e6f1e2d8a0ae33f",
+  "size": 102127627
 }
