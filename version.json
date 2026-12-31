@@ -1,11 +1,11 @@
 {
-  "version": "1.8.1",
+  "version": "1.9.0",
   "notes": [
-    "Delete practice or mistaken estimates, jobs and invoices for good, from the bottom of the job's page",
-    "Papers saved on key and mechanic jobs can be deleted. Only papers from a finished car sale have to stay five years",
-    "Printing the same job again replaces the old saved copy, so they don't pile up",
-    "The Android app can print, share and save"
+    "Website: people can ask for a key price, ask for a repair time, or get started on buy here pay here. Each one shows up under Leads",
+    "Website: every page in Spanish. It stays off until you turn it on in Settings, Website",
+    "Monson Lock and Key has its own website at its own address, with a price form and a BMW and Mercedes mail-in page. Requests show up under Leads",
+    "Hide or show the repair and buy here pay here pages in Settings, Website"
   ],
-  "sha256": "9a82e73a9f7eb9e96179578b8742cf3e910b7274548367e6a4e5154fa9c9fa53",
-  "size": 102101381
+  "sha256": "cf91fd83e4f1d6bddd20a7725bb9678cf7d2db241f2b4f6d018bf05203318cb7",
+  "size": 102074198
 }
